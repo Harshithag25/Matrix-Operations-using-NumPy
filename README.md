@@ -10,6 +10,15 @@ This repository is designed for quick learning, revision, and showcasing practic
 - Clean handling of user inputs with NumPy arrays
 - Efficient multiplication using both `np.dot()`.
 
+
+---
+
+##📦 Requirements
+-Python 3.x
+
+-NumPy library (pip install numpy)
+
+
 ---
 
 ## 📂 Project Structure
